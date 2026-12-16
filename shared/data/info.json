@@ -1,0 +1,201 @@
+{
+  "longitude": 74.3161104,
+  "input_id": "1cf9e806-bb23-4db6-afc1-4d195380756b",
+  "link": "https://www.google.com/maps/place/Professional+Lawyers+Inn+%28PLI%29/data=!4m7!3m6!1s0x39191bd8a9e89661:0x252da0f9c211381c!8m2!3d31.5608108!4d74.3161104!16s%2Fg%2F11ms5ctdv4!19sChIJYZboqdgbGTkRHDgRwvmgLSU?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "2678974347918522396",
+  "title": "Professional Lawyers Inn (PLI)",
+  "categories": [
+    "Law firm"
+  ],
+  "category": "Law firm",
+  "address": "2nd Floor, Professional Lawyers Inn (PLI), Barlas Building, 13 Fane Rd, Mozang Chungi, Lahore, 54000, Pakistan",
+  "open_hours": {
+    "Friday": [
+      "9 AM–1 PM"
+    ],
+    "Monday": [
+      "9 AM–6 PM"
+    ],
+    "Saturday": [
+      "9 AM–6 PM"
+    ],
+    "Sunday": [
+      "Closed"
+    ],
+    "Thursday": [
+      "9 AM–6 PM"
+    ],
+    "Tuesday": [
+      "9 AM–6 PM"
+    ],
+    "Wednesday": [
+      "9 AM–6 PM"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "+92 321 5013289",
+  "plus_code": "H868+8C Lahore, Pakistan",
+  "review_count": 13,
+  "review_rating": 5,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 13
+  },
+  "latitude": 31.5608108,
+  "longtitude": 74.3161104,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfS_66cvGBup1yvL-SHqkB376r1Kv6zTAaMucOR0oAyBlM-4o6s-phMbkl0dPzWUUB9YD7oehqkkKGLRTdwLgRQ17RMP62Uh-K2AAQscpBnDg20_vS76A8j9AKX7k1CJ_eJCFLfZYVnUws=w408-h272-k-no",
+  "timezone": "Asia/Karachi",
+  "price_range": "",
+  "data_id": "0x39191bd8a9e89661:0x252da0f9c211381c",
+  "street_view_url": "",
+  "place_id": "ChIJYZboqdgbGTkRHDgRwvmgLSU",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "117416952122799834743",
+    "name": "Professional Lawyers Inn (PLI) (Owner)",
+    "link": "https://www.google.com/maps/contrib/117416952122799834743"
+  },
+  "complete_address": {
+    "borough": "Mozang Chungi",
+    "street": "2nd Floor, Barlas Building, 13 Fane Rd",
+    "city": "Lahore",
+    "postal_code": "54000",
+    "state": "",
+    "country": "PK"
+  },
+  "credit_cards_accepted": null,
+  "about": null,
+  "user_reviews": [
+    {
+      "Name": "Shazia Majeed Janjua",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjW0St2QAM9OPJCDY_ESEQcVJy4pgigYLgiPqj4cf5I5rUswAor65w=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "I had a great experience with Mr.Tanveer Hayat. He's very professional, honest and hardworking. I would highly recommend Mr Tanveer for both family or civil cases. Highly satisfied with his legal services.",
+      "Images": null,
+      "When": "4 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21zeGFDMDNka1JXYjA1eVMxQnVOMjExWDJneExVRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/117530110868453719735/reviews?hl=en-US",
+      "posted_at_unix_micros": 1784704678602396,
+      "updated_at_unix_micros": 1784704678602396,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "I had a great experience with Mr.Tanveer Hayat. He's very professional, honest and hardworking. I would highly recommend Mr Tanveer for both family or civil cases. Highly satisfied with his legal services.",
+      "text_translated": "",
+      "published_at": "2026-07-22T07:17:58.602396Z"
+    },
+    {
+      "Name": "Qaiser",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjX9cjYvpsoZOgT5CDzJwIEsQ19CwnMWLDqO2mqw1DFd1VYdBJN9Pg=s120-c-rp-mo-ba12-br100",
+      "Rating": 5,
+      "Description": "Best for civil litigation. Highly recommended.",
+      "Images": null,
+      "When": "Edited 10 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21aak1VdE9Sbk5ZWjJKaWFVWnJUazEyTTBaMk9XYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/107484600922628119575/reviews?hl=en-US",
+      "posted_at_unix_micros": 1765776946605106,
+      "updated_at_unix_micros": 1767862799283847,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Best for civil litigation. Highly recommended.",
+      "text_translated": "",
+      "reply_text_original": "Thanks",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1767777898000000,
+      "reply_updated_at_unix_micros": 1767777898000000,
+      "published_at": "2025-12-15T05:35:46.605106Z"
+    },
+    {
+      "Name": "Sardar Khalil Ahmad Dogar",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocLrJbkObtBn9hV-xvve3MlVFM3tjsgJFLPrdBn9fvIJZcZ0Rg=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Hard working and trust worthy lawyer.",
+      "Images": null,
+      "When": "10 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2todFlrSllRV3QxVTBGblJGcDRiVzkzT1c4MVFtYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/104879771114129818986/reviews?hl=en-US",
+      "posted_at_unix_micros": 1768300431138596,
+      "updated_at_unix_micros": 1768300431138596,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Hard working and trust worthy lawyer.",
+      "text_translated": "",
+      "reply_text_original": "Thanks",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1768301932000000,
+      "reply_updated_at_unix_micros": 1768301932000000,
+      "published_at": "2026-01-13T10:33:51.138596Z"
+    },
+    {
+      "Name": "RAI MUHAMMAD SHOAIB KHAN KHARAL",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjWmCqKTsOqSJJPKXssVyTev8feQDmr-q6YOi9L315daGnC7rVDK4w=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Highly recommend for civil cases.",
+      "Images": null,
+      "When": "10 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tWbWVGSTVUMEpuTlRBNFdXNUdjMU41WDBkTmVHYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/112113699311278807905/reviews?hl=en-US",
+      "posted_at_unix_micros": 1767861451909008,
+      "updated_at_unix_micros": 1767861451909008,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Highly recommend for civil cases.",
+      "text_translated": "",
+      "reply_text_original": "Thanks",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1767864299000000,
+      "reply_updated_at_unix_micros": 1767864299000000,
+      "published_at": "2026-01-08T08:37:31.909008Z"
+    },
+    {
+      "Name": "Hasnain Bilal",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjWP7INDhtqzMEqPiwB5MidvDmEoiqPzdqiOmKF6I_mfqYjkJGk=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Highly recommended.",
+      "Images": null,
+      "When": "11 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25nMGFFdFZUSGw0UzBwcWFIRldjbkZqWVZJNVVtYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/112443479422617955117/reviews?hl=en-US",
+      "posted_at_unix_micros": 1765904682399777,
+      "updated_at_unix_micros": 1765904682399777,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Highly recommended.",
+      "text_translated": "",
+      "reply_text_original": "👍🏻",
+      "reply_language": "en-GB",
+      "reply_posted_at_unix_micros": 1767777916000000,
+      "reply_updated_at_unix_micros": 1767777916000000,
+      "published_at": "2025-12-16T17:04:42.399777Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
